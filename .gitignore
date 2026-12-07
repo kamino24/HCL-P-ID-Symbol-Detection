@@ -1,0 +1,9 @@
+dataset/
+outputs/
+checkpoints/
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
