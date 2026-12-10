@@ -1,0 +1,3 @@
+[submodule "third_party/DE-DETRs"]
+	path = third_party/DE-DETRs
+	url = https://github.com/encounter1997/DE-DETRs.git
